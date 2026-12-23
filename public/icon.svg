@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19332a" />
+      <stop offset="100%" stop-color="#0d1822" />
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#29404f" />
+      <stop offset="100%" stop-color="#1a2835" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <rect x="64" y="64" width="384" height="384" rx="72" fill="url(#tile)" stroke="#e5b85c" stroke-opacity="0.28" stroke-width="6" />
+  <!-- Subtle falling snow dots -->
+  <circle cx="132" cy="148" r="10" fill="#e2eefb" fill-opacity="0.55" />
+  <circle cx="384" cy="166" r="8" fill="#e2eefb" fill-opacity="0.45" />
+  <circle cx="364" cy="368" r="9" fill="#e2eefb" fill-opacity="0.4" />
+  <circle cx="144" cy="378" r="7" fill="#e2eefb" fill-opacity="0.35" />
+  <!-- Gold star finial & spruce flagpole -->
+  <path d="M196 126v256" stroke="#f0f5fa" stroke-width="24" stroke-linecap="round" />
+  <path d="M152 384h92" stroke="#f0f5fa" stroke-width="24" stroke-linecap="round" />
+  <circle cx="196" cy="118" r="22" fill="#e5b85c" />
+  <!-- Festive ruby winter flag -->
+  <path d="M204 142L368 206L204 272Z" fill="#c8282b" stroke="#f5d08a" stroke-opacity="0.35" stroke-width="6" stroke-linejoin="round" />
+  <path d="M222 206h86" stroke="#ffeaea" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round" />
+</svg>

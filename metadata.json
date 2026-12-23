@@ -1,0 +1,6 @@
+{
+  "name": "Сапёр",
+  "description": "Классический сапёр в современном тактильном дизайне с подсказками, звуками, тёмной темой и таблицей рекордов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
